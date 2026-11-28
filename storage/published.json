@@ -96782,5 +96782,13 @@
       "event_date": "2026-12-05",
       "locations": []
     }
+  },
+  {
+    "kind": "fighter_of_day",
+    "fighter_id": "ciryl_gane",
+    "selected_at": "2026-11-28T17:22:25.015182+00:00",
+    "cycle": 3,
+    "content_topic": "angle_1",
+    "gender": "male"
   }
 ]
