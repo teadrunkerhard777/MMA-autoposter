@@ -97691,5 +97691,13 @@
       "event_date": "2027-01-30",
       "locations": []
     }
+  },
+  {
+    "kind": "fighter_of_day",
+    "fighter_id": "joshua_van",
+    "selected_at": "2026-11-29T17:22:31.062782+00:00",
+    "cycle": 3,
+    "content_topic": "angle_1",
+    "gender": "male"
   }
 ]
