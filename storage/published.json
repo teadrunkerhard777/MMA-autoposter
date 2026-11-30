@@ -98471,5 +98471,13 @@
       "event_date": "2026-12-02",
       "locations": []
     }
+  },
+  {
+    "kind": "fighter_of_day",
+    "fighter_id": "valentina_shevchenko",
+    "selected_at": "2026-11-30T17:22:25.780116+00:00",
+    "cycle": 4,
+    "content_topic": "angle_4",
+    "gender": "female"
   }
 ]
