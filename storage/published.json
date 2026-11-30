@@ -97908,5 +97908,49 @@
       "event_date": "2027-01-30",
       "locations": []
     }
+  },
+  {
+    "title": "Арман Царукян и Генри Сехудо возглавят турнир RAF 17 в январе",
+    "url": "https://www.sports.ru/boxing/1117452220-arman-czarukyan-i-genri-sexudo-vozglavyat-turnir-raf-17-v-yanvare.html",
+    "published_at": "2026-11-29T11:03:00+03:00",
+    "source": "Sports.ru UFC/MMA",
+    "event_fingerprint": {
+      "categories": [
+        "fight_result"
+      ],
+      "tokens": [
+        "арман",
+        "бойца",
+        "веса",
+        "возглавят",
+        "генри",
+        "защиты",
+        "легчайшего",
+        "петтиса",
+        "победил",
+        "сехудо",
+        "состоится",
+        "суна",
+        "титулов",
+        "турнир",
+        "турнире",
+        "туше",
+        "успешной",
+        "царукян",
+        "чикаго",
+        "шарлотт",
+        "энтони",
+        "ядуна",
+        "январе",
+        "января"
+      ],
+      "participants": [
+        "arman_tsarukyan",
+        "song_yadong"
+      ],
+      "event_at": null,
+      "event_date": null,
+      "locations": []
+    }
   }
 ]
