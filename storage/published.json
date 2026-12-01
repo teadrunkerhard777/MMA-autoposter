@@ -99408,5 +99408,13 @@
         "bangkok"
       ]
     }
+  },
+  {
+    "kind": "fighter_of_day",
+    "fighter_id": "islam_makhachev",
+    "selected_at": "2026-12-01T17:22:29.378164+00:00",
+    "cycle": 4,
+    "content_topic": "angle_4",
+    "gender": "male"
   }
 ]
