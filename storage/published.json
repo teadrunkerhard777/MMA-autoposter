@@ -100485,5 +100485,13 @@
       "event_date": "2026-12-25",
       "locations": []
     }
+  },
+  {
+    "kind": "fighter_of_day",
+    "fighter_id": "kayla_harrison",
+    "selected_at": "2026-12-02T17:22:22.582085+00:00",
+    "cycle": 4,
+    "content_topic": "angle_4",
+    "gender": "female"
   }
 ]
