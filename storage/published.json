@@ -101327,5 +101327,13 @@
       "event_date": "2026-12-05",
       "locations": []
     }
+  },
+  {
+    "kind": "fighter_of_day",
+    "fighter_id": "petr_yan",
+    "selected_at": "2026-12-03T17:22:27.799856+00:00",
+    "cycle": 4,
+    "content_topic": "angle_4",
+    "gender": "male"
   }
 ]
