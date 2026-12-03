@@ -101070,5 +101070,45 @@
       "event_date": "2026-12-05",
       "locations": []
     }
+  },
+  {
+    "title": "Шон Стрикленд: «Амосов разнесет Гэрри. Я с ним боролся, он хорош»",
+    "url": "https://www.sports.ru/boxing/1117455502-shon-striklend-amosov-razneset-gerri-ya-s-nim-borolsya-on-xorosh.html",
+    "published_at": "2026-12-02T13:46:00+03:00",
+    "source": "Sports.ru UFC/MMA",
+    "event_fingerprint": {
+      "categories": [
+        "fight_announcement"
+      ],
+      "tokens": [
+        "амосов",
+        "амосовым",
+        "аравии",
+        "боролся",
+        "бывшего",
+        "весе",
+        "гэрри",
+        "декабря",
+        "иэна",
+        "победит",
+        "полусреднем",
+        "претендента",
+        "проведет",
+        "разнесет",
+        "саудовской",
+        "сказал",
+        "стрикленд",
+        "считает",
+        "титул",
+        "турнире",
+        "украинец",
+        "хорош",
+        "ярослав"
+      ],
+      "participants": [],
+      "event_at": null,
+      "event_date": "2026-12-05",
+      "locations": []
+    }
   }
 ]
