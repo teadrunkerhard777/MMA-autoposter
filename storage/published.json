@@ -102185,5 +102185,13 @@
       "event_date": "2026-12-05",
       "locations": []
     }
+  },
+  {
+    "kind": "fighter_of_day",
+    "fighter_id": "zhang_weili",
+    "selected_at": "2026-12-04T17:22:26.707561+00:00",
+    "cycle": 4,
+    "content_topic": "angle_4",
+    "gender": "female"
   }
 ]
