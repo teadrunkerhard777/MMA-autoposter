@@ -102996,5 +102996,41 @@
       "event_date": "2026-12-05",
       "locations": []
     }
+  },
+  {
+    "title": "Ярослав Амосов набрал 13 кг после взвешивания перед боем с Иэном Гэрри. Он весит 90 кг",
+    "url": "https://www.sports.ru/boxing/1117458712-yaroslav-amosov-nabral-13-kg-posle-vzveshivaniya-pered-boem-s-ienom-ge.html",
+    "published_at": "2026-12-05T16:33:00+03:00",
+    "source": "Sports.ru UFC/MMA",
+    "event_fingerprint": {
+      "categories": [
+        "fight_announcement"
+      ],
+      "tokens": [
+        "амосов",
+        "аравии",
+        "боем",
+        "весах",
+        "весит",
+        "взвешивания",
+        "гэрри",
+        "декабря",
+        "иэном",
+        "набрал",
+        "перед",
+        "показал",
+        "проведет",
+        "саудовской",
+        "сегодня",
+        "сейчас",
+        "турнире",
+        "украинец",
+        "ярослав"
+      ],
+      "participants": [],
+      "event_at": null,
+      "event_date": "2026-12-05",
+      "locations": []
+    }
   }
 ]
