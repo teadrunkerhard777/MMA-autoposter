@@ -104755,5 +104755,13 @@
       "event_date": "2027-01-30",
       "locations": []
     }
+  },
+  {
+    "kind": "fighter_of_day",
+    "fighter_id": "alex_pereira",
+    "selected_at": "2026-12-07T17:22:25.706802+00:00",
+    "cycle": 4,
+    "content_topic": "angle_4",
+    "gender": "male"
   }
 ]
