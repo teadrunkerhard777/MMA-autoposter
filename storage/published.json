@@ -105659,5 +105659,13 @@
       "event_date": null,
       "locations": []
     }
+  },
+  {
+    "kind": "fighter_of_day",
+    "fighter_id": "natalia_silva",
+    "selected_at": "2026-12-08T17:22:28.998476+00:00",
+    "cycle": 4,
+    "content_topic": "angle_4",
+    "gender": "female"
   }
 ]
