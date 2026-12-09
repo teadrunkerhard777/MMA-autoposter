@@ -106347,5 +106347,13 @@
         "las_vegas"
       ]
     }
+  },
+  {
+    "kind": "fighter_of_day",
+    "fighter_id": "khamzat_chimaev",
+    "selected_at": "2026-12-09T17:22:26.281392+00:00",
+    "cycle": 4,
+    "content_topic": "angle_4",
+    "gender": "male"
   }
 ]
