@@ -107298,5 +107298,13 @@
         "las_vegas"
       ]
     }
+  },
+  {
+    "kind": "fighter_of_day",
+    "fighter_id": "manon_fiorot",
+    "selected_at": "2026-12-10T17:22:29.608921+00:00",
+    "cycle": 4,
+    "content_topic": "angle_4",
+    "gender": "female"
   }
 ]
