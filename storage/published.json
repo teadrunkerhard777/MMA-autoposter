@@ -116327,5 +116327,47 @@
         "abu_dhabi"
       ]
     }
+  },
+  {
+    "title": "Хамзат Чимаев бросил вызов Жоржу Сен-Пьеру: «Эй, старик, давай поборемся»",
+    "url": "https://www.sports.ru/boxing/1117480947-xamzat-chimaev-brosil-vyzov-zhorzhu-sen-peru-ej-starik-davaj-poboremsy.html",
+    "published_at": "2026-12-20T12:53:00+03:00",
+    "source": "Sports.ru UFC/MMA",
+    "event_fingerprint": {
+      "categories": [
+        "statement"
+      ],
+      "tokens": [
+        "бросил",
+        "вижу",
+        "возвращайся",
+        "вызов",
+        "давай",
+        "жоржа",
+        "жоржу",
+        "здесь",
+        "победил",
+        "победы",
+        "поборемся",
+        "рашадом",
+        "секунды",
+        "сен-пьера",
+        "сен-пьеру",
+        "сказал",
+        "старик",
+        "турнире",
+        "хамзат",
+        "чимаев",
+        "эванса",
+        "эвансом",
+        "экс-чемпион"
+      ],
+      "participants": [
+        "khamzat_chimaev"
+      ],
+      "event_at": null,
+      "event_date": null,
+      "locations": []
+    }
   }
 ]
