@@ -126398,5 +126398,54 @@
       "event_date": "2027-03-13",
       "locations": []
     }
+  },
+  {
+    "title": "Ислам Махачев проведет схватку c Джейсоном Джексоном 23 января на турнире RAF 17",
+    "url": "https://www.sports.ru/boxing/1117531639-islam-maxachev-provedet-sxvatku-c-dzhejsonom-dzheksonom-23-yanvarya-na.html",
+    "published_at": "2026-12-30T21:29:00+03:00",
+    "source": "Sports.ru UFC/MMA",
+    "event_fingerprint": {
+      "categories": [
+        "fight_announcement"
+      ],
+      "tokens": [
+        "29-1",
+        "bellator",
+        "борьбы",
+        "бывшим",
+        "владеет",
+        "вольной",
+        "встретится",
+        "выступал",
+        "джейсоном",
+        "джексоном",
+        "ислам",
+        "ислама",
+        "категории",
+        "ковингтоном",
+        "колби",
+        "махачев",
+        "махачева",
+        "победитель",
+        "правилам",
+        "проведет",
+        "разу",
+        "рекорд",
+        "состоится",
+        "схватка",
+        "схватку",
+        "титулом",
+        "турнире",
+        "чемпионом",
+        "шарлотт",
+        "января"
+      ],
+      "participants": [
+        "islam_makhachev"
+      ],
+      "event_at": null,
+      "event_date": "2027-01-23",
+      "locations": []
+    }
   }
 ]
